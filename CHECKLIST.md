@@ -19,6 +19,6 @@
 - [x] `scripts/validate_submission.py` đạt; `label_ai.py --resume` đọc đủ 20 ảnh.
 
 ## Nộp
-- [ ] `git push`, mở repo trên GitHub thấy đủ file.
+- [x] `git push` lên `main` thành công (commit bài làm `02de5cb`); đã đọc lại `report/validation.json` qua GitHub và xác nhận repo public.
 - [x] Repo public; file bổ sung không chứa tài khoản CVAT, mật khẩu hoặc token; dùng email commit GitHub noreply.
 - [ ] Dán link repo lên LMS trước hạn. Chưa có URL/phiên LMS để thực hiện bước này.
