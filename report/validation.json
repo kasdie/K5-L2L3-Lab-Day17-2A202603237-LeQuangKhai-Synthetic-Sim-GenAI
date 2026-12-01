@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "ai_images": 20,
+  "groups": {
+    "g1": 4,
+    "g2": 4,
+    "g3": 4,
+    "g4": 4,
+    "g5": 4
+  },
+  "ai_boxes": {
+    "bus": 16,
+    "car": 51,
+    "person": 100
+  },
+  "total_ai_boxes": 167,
+  "occluded_ai_boxes": 105,
+  "per_image": {
+    "g1_01.png": {
+      "bus": 1,
+      "car": 2,
+      "person": 2
+    },
+    "g1_02.png": {
+      "bus": 1,
+      "car": 3,
+      "person": 1
+    },
+    "g1_03.png": {
+      "bus": 1,
+      "car": 2,
+      "person": 1
+    },
+    "g1_04.png": {
+      "bus": 1,
+      "car": 1,
+      "person": 3
+    },
+    "g2_01.png": {
+      "person": 6,
+      "bus": 1,
+      "car": 3
+    },
+    "g2_02.png": {
+      "car": 1,
+      "bus": 1,
+      "person": 4
+    },
+    "g2_03.png": {
+      "bus": 1,
+      "car": 2,
+      "person": 1
+    },
+    "g2_04.png": {
+      "bus": 1,
+      "car": 3,
+      "person": 9
+    },
+    "g3_01.png": {
+      "car": 2,
+      "person": 3
+    },
+    "g3_02.png": {
+      "car": 3,
+      "person": 5
+    },
+    "g3_03.png": {
+      "car": 2,
+      "person": 3
+    },
+    "g3_04.png": {
+      "car": 2,
+      "person": 5
+    },
+    "g4_01.png": {
+      "bus": 1,
+      "car": 2,
+      "person": 1
+    },
+    "g4_02.png": {
+      "bus": 1,
+      "car": 1,
+      "person": 2
+    },
+    "g4_03.png": {
+      "bus": 1,
+      "car": 3,
+      "person": 1
+    },
+    "g4_04.png": {
+      "bus": 1,
+      "car": 1,
+      "person": 2
+    },
+    "g5_01.png": {
+      "bus": 1,
+      "car": 4,
+      "person": 8
+    },
+    "g5_02.png": {
+      "bus": 1,
+      "car": 3,
+      "person": 21
+    },
+    "g5_03.png": {
+      "bus": 1,
+      "car": 3,
+      "person": 10
+    },
+    "g5_04.png": {
+      "bus": 1,
+      "car": 8,
+      "person": 12
+    }
+  },
+  "carla_reviews": 30,
+  "carla_visible_objects": {
+    "bus": 30,
+    "person": 32,
+    "car": 14
+  },
+  "carla_small_boxes": 8,
+  "carla_null_boxes": 457,
+  "sha256": {
+    "g1_01.png": "903f2d221a130dfe7e5c14e84714fc0b2716becd650231958794b4bafa69731b",
+    "g1_02.png": "71e4c3c508ee5b436a74f820e58fbf33676cfe8c97682d9548e0655beff6ae65",
+    "g1_03.png": "ec0c9cc8c84c5aabe886e626599ae673a1a099b908233480c9425dfebbb6aa47",
+    "g1_04.png": "27d035bd88ddaf4807a420fff03fc9569fe2e529ff866d0ba67dff735df4dfae",
+    "g2_01.png": "d2cfecd72cfad99a990ec530e02989f17d958ac1e8069267337ea46d9f6fdb83",
+    "g2_02.png": "3b4f58b58762242556738aa662f88698d0ebcd6477f7566f3129d077a37e6992",
+    "g2_03.png": "1679a4904deef570d56b96452f9f0deb856373e60a7e3a6a56273ecf94229a81",
+    "g2_04.png": "1701cb515a1d9b852d5a6afe2e6f2bd6090e0b52ffdab466a892e7e915960fb6",
+    "g3_01.png": "18a41d7c810acffc3bf48b88cf4893bfe73baf459fb9f056be7d46c7a368abed",
+    "g3_02.png": "fc026d095f659d5fd40846f90f515f18478d77ee3a033fc4dadc65152b30f335",
+    "g3_03.png": "d31047835fabbab86a7347a610dceee46f71c6df8fe7cf1b391088f89a045063",
+    "g3_04.png": "87c15e22d0621d29325c15e75527925d4624ea3fcce9ea75a97e1e758ea2992e",
+    "g4_01.png": "9ecd4008da847511b89aaefc38ce9fb1bfec8c54bd15e7790c03c419c9af7540",
+    "g4_02.png": "6598e2a4daad11bff2099ca78688a1bd3ced95790bec154d8fd4e076c1e7a0f7",
+    "g4_03.png": "8b48d39804810161d73207aba1a0ff8c1d2e378feea22d4c66116f95c6e59725",
+    "g4_04.png": "5f20513ee4a1bd56de0c759d01ca11e846f48f50df9935e41705388c016b081a",
+    "g5_01.png": "3dc6b701c2c85cff9cdb65f5e0963d8dde6fc132fc8fad91ee0d0418695d9555",
+    "g5_02.png": "713410d3433258a9a3fac081d8971d0c5d669e723e86976b6ac4eec1cf433b67",
+    "g5_03.png": "408955f1545c41f3fc139b6132f0bf529d738710f9091a67f529dbc63f73a53f",
+    "g5_04.png": "c91ec2fa26d458133dec61b39184609c28150fc979bc1a4b87ff184dffa866d6"
+  },
+  "scope": "Structural checks and CARLA mask consistency; visual annotation quality is reviewed separately."
+}
